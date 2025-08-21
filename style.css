@@ -1,0 +1,76 @@
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+
+  background-image: url('confetti.avif');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+  aspect-ratio: 9 / 16;
+  max-height: 100vh;
+  max-width: 100vw;
+  overflow: hidden;
+}
+
+.poza-mica {
+  width: 350px;
+  height: auto; /* păstrează proporțiile */
+  padding:20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+}
+.intrebare {
+  width: 350px;
+  height: auto; /* păstrează proporțiile */
+  padding:20px;
+  position: absolute;
+  top: 75%;
+  left: 56%;
+  transform: translate(-50%, -50%);
+}
+
+.principal {
+  width: 350px;
+  height: auto;
+  padding: 20px;
+  position:absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.buton1 {
+  width: 500px;
+  height: auto;
+  padding: 20px;
+  position: absolute;
+  top: 55%;
+  left: 45.55%;
+  
+}
+
+.da {
+  width:200px;
+  height: auto;
+  padding: 20px;
+  position:absolute;
+  top: 50%;
+  left:50%;
+  transform: translate(-50%, -50%);
+}
